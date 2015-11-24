@@ -11,4 +11,5 @@
     * [[News]]
     * [[Videos]]
   * [[Tutorials]]
+  * [[Designs]]
   * [[Bathtubs]]
