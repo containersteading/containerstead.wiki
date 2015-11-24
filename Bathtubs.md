@@ -10,4 +10,6 @@ http://www.twotimestwentyfeet.com/portfolio/container-pool-40ft/ - A pool built 
 
 http://www.lioncontainers.co.uk/blog/category/container-spa - A spa in a 20' container, beautifully painted.
 
-http://www.instructables.com/id/IBC-Tote-Kiddie-Pool/ - A kiddie pool constructed from an IBC. Don't cut as much, and you have a hot tub!
+http://www.instructables.com/id/IBC-Tote-Kiddie-Pool/ - A kiddie pool constructed from an IBC.
+
+https://www.youtube.com/watch?v=CMh_7ti8cuA And here's a proper hottub.
