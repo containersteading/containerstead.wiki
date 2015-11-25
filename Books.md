@@ -4,5 +4,6 @@
 - [DEPARTMENT OF DEFENSE HANDBOOK GUIDE TO CONTAINER INSPECTION FOR COMMERCIAL AND MILITARY INTERMODAL CONTAINERS 2002](https://dt56.energycdn.com/torrentdl/MyshcuvZ5eKvqnF7RaS0sw/1448982546/1672751/d9109f183424fbf099ea53630e868d8f71405226/Container%20House%20Plans/MIL_handbook_138.pdf?f=MIL_handbook_138.pdf)
 - [Stacking Shipping Containers on Land for an Off-Axis Detector](https://dt56.energycdn.com/torrentdl/MyshcuvZ5eKvqnF7RaS0sw/1448982546/1672751/d9109f183424fbf099ea53630e868d8f71405226/Container%20House%20Plans/fermi_stress_test.pdf?f=fermi_stress_test.pdf)
 - [Container Atlas: A Practical Guide to Container Architecture](http://www.goodreads.com/book/show/8390747-container-atlas) (part of our library)
+- [Container Handbook](https://www.containerhandbuch.de/chb_e/index.html) (online)
 
 More books: http://residentialshippingcontainerprimer.com/books%20to%20buy
